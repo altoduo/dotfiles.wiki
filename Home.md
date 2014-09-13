@@ -1,4 +1,4 @@
-Welcome to the altoduo/dotfiles wiki!
+Welcome to the altoduo/dotfiles wiki! See the pages on the right for more information.
 
 ## Setup / Installation
 #### Simple
