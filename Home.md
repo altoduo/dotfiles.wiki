@@ -1,0 +1,16 @@
+Welcome to the altoduo/dotfiles wiki!
+
+## Setup / Installation
+#### Simple
+1. Clone into any preferred directory.
+2. `cd` into `dotfiles/` and run `./scripts/setup`
+
+#### Advanced
+1. Clone into any preferred directory.
+2. In your shell, export the global path variable `$AWESOME_PATH` to the location of your `dotfiles/` clone.
+    1. For example, in your `~/.bashrc` put the following line: `export AWESOME_PATH=~/scripts/dotfiles`
+3. Source your preferred files from dotfiles.
+    1. For example add the following line to your `~/.bashrc` file: `source $AWESOME_PATH/bash/.bashrc`
+4. To pull all git submodules, run the following two commands from the `dotfiles` directory:
+    1. `git submodule update --init --recursive`
+    2. `git submodule foreach git pull origin master`
