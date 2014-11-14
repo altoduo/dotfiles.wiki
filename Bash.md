@@ -22,6 +22,9 @@ Replacement for basic `cd` command that attempts to resolve typeos.  Also allows
 Often we want to search if a certain process is running. Instead of typing `top` and searching for your process, this is a live top that filters processes. Example:
     * `gtop python` will show you only python processes that are running.
 
+### `launch`
+It is convenient to launch GUI applications from the command line.  This can often cause problems due to error message dumps in the terminal and blocks attempts to reattach other detached sessions.
+    * `launch [application]`
 
 ## Bash Colors
 Located in `dotfiles/bash/bash_colors`. Bash Colors is a helpful library of wonderful bash colors.
