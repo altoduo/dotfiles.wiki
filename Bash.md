@@ -20,14 +20,17 @@ Replacement for basic `cd` command that attempts to resolve typeos.  Also allows
 
 ### `gtop`
 Often we want to search if a certain process is running. Instead of typing `top` and searching for your process, this is a live top that filters processes. Example:
+
     * `gtop python` will show you only python processes that are running.
 
 ### `puburl`
 We want to share files and directories with people quickly and on the command line. Using Dropbox, `puburl` will automatically place the given argument in the Public folder and paste the public url to your clipboard as well as echo out the url and the success or failure of the program. Requires Dropbox (in your home directory) and xclip.
-    * `puburl [file or directory]`
+
+    * `puburl [file or directory]` 
 
 ### `launch`
 It is convenient to launch GUI applications from the command line.  This can often cause problems due to error message dumps in the terminal and blocks attempts to reattach other detached sessions.
+
     * `launch [application]`
 
 ## Bash Colors
