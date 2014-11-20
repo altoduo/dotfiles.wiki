@@ -1,3 +1,4 @@
 * [Home](Home)
-* [BASH](Bash)
+* [Bash](Bash)
     * [Scripts](Scripts)
+* [Vim](Vim)
