@@ -2,3 +2,5 @@
 * [Bash](Bash)
     * [Scripts](Scripts)
 * [Vim](Vim)
+* [Git](Git)
+* [Tmux](Tmux)
