@@ -2,8 +2,16 @@ Welcome to the altoduo/dotfiles wiki! See the pages on the right for more inform
 
 ## Setup / Installation
 #### Simple
+
+##### Shell
 1. Clone into any preferred directory.
 2. `cd` into `dotfiles/` and run `./scripts/setup`
+
+##### Ansible
+1. Clone into any preferred directory.
+2. `cd` into `dotfiles/scripts/playbook` and run `ansible-playbook -i inventory playbook.yml`
+
+Note: This installs for user `vagrant`. To change the user, edit `dotfiles/scripts/playbook/playbook.yml`
 
 #### Advanced
 1. Clone into any preferred directory.
